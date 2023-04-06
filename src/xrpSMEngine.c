@@ -493,8 +493,7 @@ void _SmDeferEvent( tSmInstance *pSM, tStateEvent *pNewEvent )
             DbgLog( DBG_MODULE_SM_ENGINE, DBG_LEVEL_NOISE, "%s state: %s" INST_NAME ST_NAME );
         }
 #elif defined( RDK )
-        XLOGD_ERROR( "%s event unused: e: %d, d: %d" INST_NAME, pNewEvent->mID, pNewEvent->mData );
-        XLOGD_DEBUG( "%s state: %s" INST_NAME ST_NAME );
+        XLOGD_ERROR( "%s state: %s event unused: e: %d, d: %d" INST_NAME ST_NAME, pNewEvent->mID, pNewEvent->mData );
 #endif
     }
 }
